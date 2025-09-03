@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horo Memory - ค้นหาเบอร์มงคล</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-[#315053] shadow-md py-3 sm:py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="./asset/images/logo/Horomemory-03.png" alt="Horo Memory Logo" class="h-12 sm:h-14">
+            </div>
+            <div class="flex items-center space-x-2 sm:space-x-4">
+                <!-- Social Icons -->
+                <a href="https://www.youtube.com/@thefoiimemory" class="text-[#E3C07E] hover:text-white">
+                    <i class="fab fa-youtube fa-fw text-xl sm:text-2xl"></i>
+                </a>
+                <a href="https://www.facebook.com/horomemory" class="text-[#E3C07E] hover:text-white">
+                    <i class="fab fa-facebook fa-fw text-xl sm:text-2xl"></i>
+                </a>
+                <a href="https://www.instagram.com/Horomemory/#" class="text-[#E3C07E] hover:text-white">
+                    <i class="fab fa-instagram fa-fw text-xl sm:text-2xl"></i>
+                </a>
+                <a href="https://www.tiktok.com/@horomemory" class="text-[#E3C07E] hover:text-white">
+                    <i class="fab fa-tiktok fa-fw text-xl sm:text-2xl"></i>
+                </a>
+                <a href="https://lin.ee/wg4S3oX" class="text-[#E3C07E] hover:text-white">
+                    <i class="fab fa-line fa-fw text-xl sm:text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-2 sm:p-4">
+        <!-- Search Filters -->
+        <div class="search-box text-white mb-6 sm:mb-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                <!-- Left Column -->
+                <div class="lg:col-span-2">
+                    <!-- Fixed Position Numbers -->
+                    <div class="mb-6">
+                        <label class="block mb-2 font-medium text-center sm:text-left text-[#E3C07E]">เบอร์ที่ต้องการ (ระบุตำแหน่ง)</label>
+                        <div class="flex flex-wrap items-center gap-1 justify-center sm:justify-start">
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-0" value="0" disabled>
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-1">
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-2">
+                            <span class="text-xl font-bold mx-1">-</span>
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-3">
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-4">
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-5">
+                            <span class="text-xl font-bold mx-1">-</span>
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-6">
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-7">
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-8">
+                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-9">
+                        </div>
+                    </div>
+
+                    <!-- Desired/Undesired Numbers -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="mb-6 md:mb-0">
+                            <label class="block mb-2 font-medium text-[#E3C07E]"><i class="fas fa-thumbs-up icon-thumbs-up"></i> ตัวเลขที่ต้องการ</label>
+                            <div class="flex flex-wrap gap-2" id="desired-nums-container">
+                                <!-- JS will generate buttons here -->
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block mb-2 font-medium text-[#E3C07E]"><i class="fas fa-thumbs-down icon-thumbs-down"></i> ตัวเลขที่ไม่ต้องการ</label>
+                            <div class="flex flex-wrap gap-2" id="undesired-nums-container">
+                                <!-- JS will generate buttons here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="lg:col-span-1">
+                    <div class="grid grid-cols-1 gap-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="sum-filter" class="block text-sm font-medium text-gray-200 mb-1">ผลรวม</label>
+                                <select id="sum-filter" class="w-full p-2 rounded-md bg-gray-100 text-gray-800 border-gray-300 focus:ring-2 focus:ring-[#C5A465] focus:border-[#C5A465]">
+                                </select>
+                            </div>
+                            <div>
+                                <label for="carrier-filter" class="block text-sm font-medium text-gray-200 mb-1">เครือข่าย</label>
+                                <select id="carrier-filter" class="w-full p-2 rounded-md bg-gray-100 text-gray-800 border-gray-300 focus:ring-2 focus:ring-[#C5A465] focus:border-[#C5A465]">
+                                    <option value="">ทั้งหมด</option>
+                                    <option value="AIS">AIS</option>
+                                    <option value="TRUE">TRUE</option>
+                                    <option value="DTAC">DTAC</option>
+                                    <option value="MY">MY</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="type-filter" class="block text-sm font-medium text-gray-200 mb-1">ประเภท</label>
+                                <select id="type-filter" class="w-full p-2 rounded-md bg-gray-100 text-gray-800 border-gray-300 focus:ring-2 focus:ring-[#C5A465] focus:border-[#C5A465]">
+                                    <option value="">ทั้งหมด</option>
+                                    <option value="รายเดือน">รายเดือน</option>
+                                    <option value="เติมเงิน">เติมเงิน</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="price-filter" class="block text-sm font-medium text-gray-200 mb-1">ราคา</label>
+                                <select id="price-filter" class="w-full p-2 rounded-md bg-gray-100 text-gray-800 border-gray-300 focus:ring-2 focus:ring-[#C5A465] focus:border-[#C5A465]">
+                                    <option value="">ทั้งหมด</option>
+                                    <option value="0-1000">0 - 1,000</option>
+                                    <option value="1001-3000">1,001 - 3,000</option>
+                                    <option value="3001-5000">3,001 - 5,000</option>
+                                    <option value="5001+">5,001+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <button id="search-btn" class="w-full bg-[#C5A465] hover:bg-[#b39154] text-white font-bold py-3 rounded-lg transition-all transform hover:scale-105">ค้นหา</button>
+                            <button id="clear-btn" class="w-full bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-3 rounded-lg transition-all transform hover:scale-105">ล้างข้อมูล</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <h2 class="text-xl sm:text-2xl font-semibold text-gray-800 mb-4">เบอร์มงคล</h2>
+        <div class="flex flex-col sm:flex-row justify-between items-center mb-4">
+            <div id="results-count" class="text-gray-600 mb-2 sm:mb-0"></div>
+            <div class="flex items-center space-x-2 text-sm">
+                <label for="items-per-page" class="text-gray-600">แสดง :</label>
+                <select id="items-per-page" class="p-1 rounded-md border-gray-300 focus:ring-2 focus:ring-[#C5A465] focus:border-[#C5A465]">
+                    <option value="12" selected>12</option>
+                    <option value="24">24</option>
+                    <option value="48">48</option>
+                    <option value="96">96</option>
+                </select>
+                <span class="text-gray-600">รายการ</span>
+            </div>
+        </div>
+        <div id="results-grid" class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-4">
+            <!-- JS will populate this section -->
+        </div>
+        <div id="no-results" class="hidden text-center py-10 text-gray-500">
+            <p class="text-xl">ไม่พบเบอร์ที่ตรงตามเงื่อนไข</p>
+        </div>
+
+        <!-- Pagination -->
+        <div id="pagination-container" class="flex flex-wrap justify-center items-center gap-2 mt-8">
+            <!-- JS will populate this section -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 mt-8 text-gray-500 text-sm">
+        Copyright © 2025 Horo Memory
+    </footer>
+
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

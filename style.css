@@ -1,0 +1,68 @@
+html,
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #f0f2f5;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #f0f2f5;
+}
+/* Custom styles for better look and feel */
+.search-box {
+    background-color: #345B56;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.num-btn.desired.selected { background-color: #4CAF50; color: white; border-color: #388E3C; }
+.num-btn.undesired.selected { background-color: #F44336; color: white; border-color: #D32F2F; }
+.num-btn:disabled { background-color: #BDBDBD; cursor: not-allowed; color: #757575; }
+.card {
+    background-color: white;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    box-shadow: 0 2px 8px #E3C07E;
+    border: 2px solid #E3C07E;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+.pagination-btn {
+    min-width: 2rem;
+    height: 2.5rem;
+    padding: 0 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.pagination-btn.active {
+    background-color: #C5A465;
+    color: white;
+    border-color: #C5A465;
+}
+.pagination-btn.disabled {
+    background-color: #f3f4f6;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+.pagination-ellipsis {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: auto;
+    height: 2.5rem;
+    padding: 0 0.25rem;
+    color: #6b7280;
+}
+
+.icon-thumbs-up {
+    color: rgb(3, 230, 3);
+}
+
+.icon-thumbs-down {
+    color: red;
+}
