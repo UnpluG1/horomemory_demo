@@ -51,19 +51,19 @@
                     <!-- Fixed Position Numbers -->
                     <div class="mb-6">
                         <label class="block mb-2 font-medium text-center sm:text-left text-[#E3C07E]">เบอร์ที่ต้องการ (ระบุตำแหน่ง)</label>
-                        <div class="flex flex-wrap items-center gap-1 justify-center sm:justify-start">
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-0" value="0" disabled>
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-1">
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-2">
-                            <span class="text-xl font-bold mx-1">-</span>
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-3">
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-4">
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-5">
-                            <span class="text-xl font-bold mx-1">-</span>
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-6">
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-7">
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-8">
-                            <input type="text" maxlength="1" class="w-8 h-8 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-9">
+                        <div class="flex flex-nowrap items-center gap-1 justify-center sm:justify-start">
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-0" value="0" disabled>
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-1">
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-2">
+                            <span class="text-xl font-bold mx-0 sm:mx-1">-</span>
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-3">
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-4">
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-5">
+                            <span class="text-xl font-bold mx-0 sm:mx-1">-</span>
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-6">
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-7">
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-8">
+                            <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-9">
                         </div>
                     </div>
 
@@ -71,13 +71,13 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div class="mb-6 md:mb-0">
                             <label class="block mb-2 font-medium text-[#E3C07E]"><i class="fas fa-thumbs-up icon-thumbs-up"></i> ตัวเลขที่ต้องการ</label>
-                            <div class="flex flex-wrap gap-2" id="desired-nums-container">
+                            <div class="flex flex-nowrap gap-1" id="desired-nums-container">
                                 <!-- JS will generate buttons here -->
                             </div>
                         </div>
                         <div>
                             <label class="block mb-2 font-medium text-[#E3C07E]"><i class="fas fa-thumbs-down icon-thumbs-down"></i> ตัวเลขที่ไม่ต้องการ</label>
-                            <div class="flex flex-wrap gap-2" id="undesired-nums-container">
+                            <div class="flex flex-nowrap gap-1" id="undesired-nums-container">
                                 <!-- JS will generate buttons here -->
                             </div>
                         </div>

@@ -48,7 +48,7 @@ function formatPhoneNumber(numStr) {
 
 function createNumberButtons() {
     for (let i = 0; i <= 9; i++) {
-        const btnClasses = 'num-btn w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-medium cursor-pointer transition-all ease-in-out border-2 border-transparent bg-gray-200 text-gray-800';
+        const btnClasses = 'num-btn w-7 h-7 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-medium cursor-pointer transition-all ease-in-out border-2 border-transparent bg-gray-200 text-gray-800';
         
         const dBtn = document.createElement('button');
         dBtn.textContent = i;
