@@ -44,12 +44,12 @@
     <main class="container mx-auto p-2 sm:p-4">
         <!-- Search Filters -->
         <div class="search-box text-white mb-6 sm:mb-8">
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-2 lg:gap-6">
 
                 <!-- Left Column -->
                 <div class="lg:col-span-2">
                     <!-- Fixed Position Numbers -->
-                    <div class="mb-6">
+                    <div class="mb-2">
                         <label class="block mb-2 font-medium text-center sm:text-left text-[#E3C07E]">เบอร์ที่ต้องการ (ระบุตำแหน่ง)</label>
                         <div class="flex flex-nowrap items-center gap-1 justify-center sm:justify-start">
                             <input type="text" maxlength="1" class="w-6 h-6 sm:w-10 sm:h-10 text-center border border-gray-300 rounded-md text-lg font-semibold text-gray-800" id="pos-0" value="0" disabled>
@@ -68,8 +68,8 @@
                     </div>
 
                     <!-- Desired/Undesired Numbers -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="mb-6 md:mb-0">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:gap-6">
+                        <div class="mb-2 md:mb-0">
                             <label class="block mb-2 font-medium text-[#E3C07E]"><i class="fas fa-thumbs-up icon-thumbs-up"></i> ตัวเลขที่ต้องการ</label>
                             <div class="flex flex-nowrap gap-1" id="desired-nums-container">
                                 <!-- JS will generate buttons here -->
@@ -86,8 +86,8 @@
 
                 <!-- Right Column -->
                 <div class="lg:col-span-1">
-                    <div class="grid grid-cols-1 gap-4">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="grid grid-cols-1 gap-2 sm:gap-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-4">
                             <div>
                                 <label for="sum-filter" class="block text-sm font-medium text-gray-200 mb-1">ผลรวม</label>
                                 <select id="sum-filter" class="w-full p-2 rounded-md bg-gray-100 text-gray-800 border-gray-300 focus:ring-2 focus:ring-[#C5A465] focus:border-[#C5A465]">
